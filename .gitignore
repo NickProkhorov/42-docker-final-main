@@ -1,0 +1,37 @@
+# --- Go build artifacts ---
+/bin/
+/build/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# --- Go module cache ---
+/vendor/
+go.work
+go.work.sum
+
+# --- IDE и редакторы ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+.DS_Store
+
+# --- Docker ---
+/docker-compose.override.yml
+.env
+*.log
+
+# --- Базы данных и временные файлы ---
+tracker.db
+*.sqlite
+*.db
+
+# --- Системные каталоги macOS ---
+__MACOSX/
